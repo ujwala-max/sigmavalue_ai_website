@@ -1,5 +1,9 @@
 @charset "UTF-8";
 
+/* Reuse Design 2's Explore More modal presentation. The layer keeps Design 4's
+   own unlayered page styles authoritative while exposing the shared modal rules. */
+@import url("../design2/design2.css") layer(design-two-explore-modals);
+
 /* ==========================================================================
    SigmaValue Official Design System & Theme Variables
    ========================================================================== */
@@ -2307,5 +2311,1151 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   .ai-assistant-wrapper {
     bottom: 50px;
     right: 10px;
+  }
+}
+
+.enterprise-ai-dialog {
+  width: 100%;
+  max-width: 900px !important;
+  margin: 1rem auto;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  min-height: 520px;
+  max-height: 520px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(67, 160, 155, 0.45) !important;
+  border-radius: 18px !important;
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(67, 160, 155, 0.08),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 8% 10%,
+      rgba(232, 112, 66, 0.08),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 92% 90%,
+      rgba(67, 160, 155, 0.06),
+      transparent 25%
+    ),
+    #050a10 !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.65),
+    0 0 45px rgba(67, 160, 155, 0.08);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header {
+  position: relative;
+  height: 125px;
+  min-height: 125px;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  padding: 18px 70px 10px !important;
+  border: none !important;
+  background: transparent !important;
+  text-align: center;
+  z-index: 20;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header > div {
+  width: 100%;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header > div > span {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 8px;
+  color: #43d1ca !important;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header > div > span::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  display: block;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #43d1ca
+  );
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header > div > span::after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  display: block;
+  background: linear-gradient(
+    90deg,
+    #43d1ca,
+    transparent
+  );
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header .modal-title {
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-family: var(--font-brand);
+  font-size: clamp(22px, 2.6vw, 32px) !important;
+  font-weight: 700 !important;
+  line-height: 1.04 !important;
+  letter-spacing: -1px !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header .modal-title em {
+  color: #43d1ca !important;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-header p {
+  display: block;
+  max-width: 470px;
+  margin: 5px auto 0 !important;
+  color: rgba(255, 255, 255, 0.62) !important;
+  font-size: 8px !important;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-close {
+  position: absolute;
+  top: 16px;
+  right: 17px;
+  width: 30px;
+  height: 30px;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.65) !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  text-decoration: none !important;
+  z-index: 30;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-close:hover {
+  color: #ffffff !important;
+  border-color: rgba(232, 112, 66, 0.45) !important;
+  background: rgba(232, 112, 66, 0.10) !important;
+  transform: rotate(90deg);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-close svg {
+  width: 14px;
+  height: 14px;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-body {
+  position: relative;
+  height: 395px;
+  min-height: 395px;
+  max-height: 395px;
+  padding: 0 !important;
+  overflow: hidden;
+  background: transparent !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-layout {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(820px, calc(100% - 50px));
+  height: 395px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-grid {
+  position: absolute;
+  inset: -10px;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(19, 203, 208, 0.22) 1px,
+      transparent 1.4px
+    );
+  background-size: 25px 25px;
+  mask-image:
+    radial-gradient(
+      ellipse at center,
+      #000 30%,
+      transparent 90%
+    );
+  -webkit-mask-image:
+    radial-gradient(
+      ellipse at center,
+      #000 30%,
+      transparent 90%
+    );
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-layout::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 320px;
+  height: 240px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(67, 160, 155, 0.12),
+      transparent 68%
+    );
+  filter: blur(16px);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-network {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-line {
+  fill: none;
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  opacity: 0.72;
+  filter: drop-shadow(0 0 4px currentColor);
+  transition:
+    opacity 0.25s ease,
+    stroke-width 0.25s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-coral {
+  color: #e87042;
+  stroke: #e87042;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-teal {
+  color: #43d1ca;
+  stroke: #43d1ca;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-line.network-active {
+  opacity: 1;
+  stroke-width: 2.2;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-dot {
+  stroke: none;
+  animation:
+    enterprise-ai-network-dot
+    1.7s ease-in-out infinite alternate;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-dot-coral {
+  fill: #e87042;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.network-dot-teal {
+  fill: #43d1ca;
+}
+
+@keyframes enterprise-ai-network-dot {
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connector {
+  position: absolute;
+  width: 125px;
+  height: 1px;
+  z-index: 3;
+  pointer-events: none;
+  transform-origin: left center;
+  background:
+    linear-gradient(
+      90deg,
+      #43d1ca,
+      rgba(67, 209, 202, 0)
+    );
+  box-shadow:
+    0 0 7px
+    rgba(67, 160, 155, 0.45);
+  animation:
+    enterprise-ai-connector-pulse
+    2.4s ease-in-out infinite alternate;
+}
+
+@keyframes enterprise-ai-connector-pulse {
+  from {
+    opacity: 0.5;
+    filter: brightness(0.85);
+  }
+
+  to {
+    opacity: 1;
+    filter: brightness(1.25);
+  }
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.connector-1 {
+  left: 25%;
+  top: 42%;
+  transform: rotate(28deg);
+  background:
+    linear-gradient(
+      90deg,
+      #e87042,
+      rgba(232, 112, 66, 0)
+    );
+  box-shadow:
+    0 0 7px
+    rgba(232, 112, 66, 0.42);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.connector-2 {
+  right: 25%;
+  top: 42%;
+  transform: rotate(-28deg);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.connector-3 {
+  left: 25%;
+  top: 70%;
+  transform: rotate(-28deg);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.connector-4 {
+  right: 25%;
+  top: 70%;
+  transform: rotate(28deg);
+  background:
+    linear-gradient(
+      90deg,
+      #e87042,
+      rgba(232, 112, 66, 0)
+    );
+  box-shadow:
+    0 0 7px
+    rgba(232, 112, 66, 0.42);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card {
+  position: absolute !important;
+  z-index: 5;
+  width: 220px;
+  height: 148px;
+  min-height: 148px;
+  max-height: 148px;
+  overflow: hidden;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 12px !important;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(9, 19, 29, 0.96),
+      rgba(5, 12, 20, 0.92)
+    ) !important;
+  border: 1px solid rgba(67, 160, 155, 0.26) !important;
+  box-shadow:
+    0 14px 35px rgba(0, 0, 0, 0.42),
+    inset 0 0 22px rgba(67, 160, 155, 0.035);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1 {
+  top: 18px;
+  left: 0;
+  border-color:
+    rgba(232, 112, 66, 0.34) !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-2 {
+  top: 18px;
+  right: 0;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-3 {
+  top: 200px;
+  left: 0;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4 {
+  top: 200px;
+  right: 0;
+  border-color:
+    rgba(232, 112, 66, 0.34) !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card:hover,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.solution-active {
+  transform: translateY(-3px);
+  border-color:
+    rgba(67, 210, 202, 0.60) !important;
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.48),
+    0 0 22px rgba(67, 160, 155, 0.10);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1:hover,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1.solution-active,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4:hover,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4.solution-active {
+  border-color:
+    rgba(232, 112, 66, 0.70) !important;
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.48),
+    0 0 22px rgba(232, 112, 66, 0.12);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card .card-body {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 20px;
+  grid-template-rows: auto 1fr;
+  gap: 0 8px;
+  width: 100%;
+  height: 100%;
+  padding: 15px 15px 12px !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-card-top {
+  display: contents;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.enterprise-card-top > span:first-child {
+  width: 42px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  border-radius: 9px;
+  color: #43d1ca;
+  background:
+    rgba(67, 160, 155, 0.08);
+  border:
+    1px solid
+    rgba(67, 160, 155, 0.28);
+  font-size: 18px;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1
+.enterprise-card-top > span:first-child,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4
+.enterprise-card-top > span:first-child {
+  color: #e87042;
+  border-color:
+    rgba(232, 112, 66, 0.28);
+  background:
+    rgba(232, 112, 66, 0.07);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.enterprise-card-top > span:first-child svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.6;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.enterprise-card-top .badge {
+  padding: 0 !important;
+  margin-left: 7px;
+  align-self: center;
+  background: transparent !important;
+  color: #43d1ca !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1
+.enterprise-card-top .badge,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4
+.enterprise-card-top .badge {
+  color: #e87042 !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.enterprise-card-arrow {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: center;
+  justify-self: end;
+  color: #43d1ca;
+  font-size: 14px;
+  opacity: 0.85;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-1
+.enterprise-card-arrow,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card.card-4
+.enterprise-card-arrow {
+  color: #e87042;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card:hover
+.enterprise-card-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.card-title {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-family: var(--font-brand);
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.card-text {
+  grid-column: 1 / 4;
+  grid-row: 2;
+  margin: 8px 0 0 !important;
+  color: rgba(255, 255, 255, 0.60) !important;
+  font-size: 7.5px !important;
+  font-weight: 400;
+  line-height: 1.45 !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-connected-card
+.enterprise-card-action {
+  display: none !important;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 150px;
+  height: 150px;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter:
+    drop-shadow(
+      0 0 16px
+      rgba(67, 210, 202, 0.28)
+    );
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform:
+    translate(-50%, -50%)
+    rotate(45deg);
+  border:
+    1px solid
+    rgba(67, 160, 155, 0.42);
+  background:
+    rgba(67, 160, 155, 0.01);
+  pointer-events: none;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-orbit-one {
+  width: 82px;
+  height: 82px;
+  border-color:
+    rgba(67, 210, 202, 0.62);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-orbit-two {
+  width: 120px;
+  height: 120px;
+  border-color:
+    rgba(67, 160, 155, 0.40);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-platform {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 70px;
+  height: 70px;
+  transform:
+    translate(-50%, -50%)
+    rotate(45deg);
+  display: block;
+  border:
+    1px solid
+    rgba(67, 210, 202, 0.65);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(67, 160, 155, 0.22),
+      rgba(5, 20, 28, 0.72)
+    );
+  box-shadow:
+    0 0 18px
+    rgba(67, 210, 202, 0.18),
+    inset 0 0 20px
+    rgba(67, 210, 202, 0.08);
+  animation:
+    enterprise-ai-core-float
+    3s ease-in-out infinite alternate;
+}
+
+@keyframes enterprise-ai-core-float {
+  from {
+    margin-top: 3px;
+    filter: brightness(0.9);
+  }
+
+  to {
+    margin-top: -4px;
+    filter: brightness(1.18);
+  }
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-cube-top,
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-cube-front {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: block;
+  background: #7cffff;
+  box-shadow:
+    0 0 18px
+    rgba(92, 255, 255, 0.88);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-cube-top {
+  width: 34px;
+  height: 34px;
+  transform:
+    translate(-50%, -72%)
+    rotate(30deg)
+    skewX(-30deg);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-ai-core-cube-front {
+  width: 27px;
+  height: 20px;
+  transform:
+    translate(-50%, 12%)
+    rotate(30deg)
+    skewX(-30deg);
+  opacity: 0.48;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-all-capabilities {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 18px !important;
+  border: none !important;
+  border-radius: 999px !important;
+  background:
+    linear-gradient(
+      90deg,
+      #e87042,
+      #43bdb7
+    ) !important;
+  color: #ffffff !important;
+  font-size: 8px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  box-shadow:
+    0 0 18px
+    rgba(67, 160, 155, 0.18);
+  z-index: 20;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-all-capabilities:hover {
+  transform:
+    translateX(-50%)
+    translateY(-2px);
+  box-shadow:
+    0 0 25px
+    rgba(67, 160, 155, 0.3);
+}
+
+.enterprise-ai-modal.enterprise-ai-modal-connected
+.enterprise-all-capabilities svg {
+  width: 12px;
+  height: 12px;
+}
+
+.enterprise-ai-backdrop {
+  background:
+    rgba(2, 5, 8, 0.82) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+@media (max-width: 900px) {
+  .enterprise-ai-dialog {
+    width: calc(100% - 24px);
+    max-width: 900px !important;
+    margin: 12px auto;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected {
+    height: min(520px, calc(100vh - 24px));
+    min-height: min(520px, calc(100vh - 24px));
+    max-height: calc(100vh - 24px);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header {
+    height: 112px;
+    min-height: 112px;
+    padding: 16px 52px 8px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header .modal-title {
+    font-size: clamp(20px, 5vw, 28px) !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header p {
+    max-width: 390px;
+    font-size: 7.5px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-body {
+    height: calc(100% - 112px);
+    min-height: 0;
+    max-height: none;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-layout {
+    width: calc(100% - 28px);
+    height: 100%;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card {
+    width: 190px;
+    height: 132px;
+    min-height: 132px;
+    max-height: 132px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-1,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-2 {
+    top: 12px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-3,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-4 {
+    top: 176px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-1,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-3 {
+    left: 0;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-2,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-4 {
+    right: 0;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-core {
+    transform:
+      translate(-50%, -50%)
+      scale(0.82);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connector {
+    width: 88px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-1 {
+    left: 28%;
+    top: 42%;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-2 {
+    right: 28%;
+    top: 42%;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-3 {
+    left: 28%;
+    top: 68%;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-4 {
+    right: 28%;
+    top: 68%;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-all-capabilities {
+    bottom: 7px;
+  }
+}
+
+@media (max-width: 600px) {
+  .enterprise-ai-dialog {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected {
+    height: calc(100vh - 16px);
+    min-height: 500px;
+    max-height: calc(100vh - 16px);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header {
+    height: 105px;
+    min-height: 105px;
+    padding: 14px 45px 6px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header > div > span::before,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header > div > span::after {
+    width: 20px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header .modal-title {
+    font-size: 20px !important;
+    letter-spacing: -0.6px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-header p {
+    max-width: 300px;
+    font-size: 7px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-body {
+    height: calc(100% - 105px);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-layout {
+    width: calc(100% - 18px);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card {
+    width: 145px;
+    height: 118px;
+    min-height: 118px;
+    max-height: 118px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-1,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-2 {
+    top: 10px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-3,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-4 {
+    top: 158px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .card-body {
+    grid-template-columns: 34px minmax(0, 1fr) 14px;
+    padding: 11px 10px 9px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .enterprise-card-top > span:first-child {
+    width: 34px;
+    height: 27px;
+    border-radius: 7px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .enterprise-card-top > span:first-child svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .card-title {
+    font-size: 8.5px !important;
+    line-height: 1.2 !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .card-text {
+    margin-top: 5px !important;
+    font-size: 6.2px !important;
+    line-height: 1.35 !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .enterprise-card-top .badge {
+    font-size: 7px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-card-arrow {
+    font-size: 11px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-core {
+    transform:
+      translate(-50%, -50%)
+      scale(0.58);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connector {
+    width: 58px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-1 {
+    left: 29%;
+    top: 43%;
+    transform: rotate(25deg);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-2 {
+    right: 29%;
+    top: 43%;
+    transform: rotate(-25deg);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-3 {
+    left: 29%;
+    top: 67%;
+    transform: rotate(-25deg);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .connector-4 {
+    right: 29%;
+    top: 67%;
+    transform: rotate(25deg);
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-all-capabilities {
+    bottom: 6px;
+    padding: 7px 14px !important;
+    font-size: 7px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-all-capabilities svg {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card {
+    width: 132px;
+    height: 112px;
+    min-height: 112px;
+    max-height: 112px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-3,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card.card-4 {
+    top: 150px;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .card-title {
+    font-size: 8px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card
+  .card-text {
+    font-size: 5.8px !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-core {
+    transform:
+      translate(-50%, -50%)
+      scale(0.50);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .network-dot,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connector,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-ai-core-platform {
+    animation: none !important;
+  }
+
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-connected-card,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-card-arrow,
+  .enterprise-ai-modal.enterprise-ai-modal-connected
+  .enterprise-all-capabilities {
+    transition: none !important;
   }
 }

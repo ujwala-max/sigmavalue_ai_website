@@ -30,6 +30,7 @@ function useChapterScroll(count) {
 
     // Smooth Mouse Wheel chapter stepping
     const handleWheel = (e) => {
+      if (e.defaultPrevented || document.querySelector(".modal.show .super-agent-modal, .modal.show .enterprise-ai-modal")) return;
       // Check if target is an internal scrollable element with remaining scroll
       let el = e.target;
       let hasInternalScroll = false;
@@ -61,6 +62,7 @@ function useChapterScroll(count) {
 
     // Keyboard navigation (Arrow keys & Page up/down)
     const handleKeyDown = (e) => {
+      if (document.querySelector(".modal.show .super-agent-modal, .modal.show .enterprise-ai-modal")) return;
       if (["INPUT", "TEXTAREA"].includes(e.target?.tagName)) return;
 
       if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === " ") {

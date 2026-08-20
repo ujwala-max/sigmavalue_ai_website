@@ -40,16 +40,6 @@ const SERVICES = [
     bullets: ["AI and process automation", "GIS-powered operations", "Connected digital workflows"]
   },
   {
-    title: "REAL ESTATE\nTRANSFORMATION",
-    cat: "Real Estate",
-    loc: "Technology & Digital Services",
-    desc: "Technology-led transformation of real estate operations using AI, automation, GIS, data intelligence, and digital workflows.",
-    icon: "land",
-    accent: [0.3333, 0.5804, 0.5059],
-    specs: [["Data", "Intelligence"], ["Process", "Automation"], ["Modern", "Operations"]],
-    bullets: ["Technology-led transformation", "Real estate data intelligence", "Digitized business operations"]
-  },
-  {
     title: "DEAL STRUCTURING &\nCAPITAL ADVISORY",
     cat: "Capital Advisory",
     loc: "Commercial & Financial Outcomes",
@@ -91,7 +81,7 @@ const cards = SERVICES.map((service, index) => ({
   href: "#contact"
 }));
 
-const contact = { key: "contact", num: "10", cat: "Contact", title: "LET'S BUILD\nWHAT'S NEXT", loc: "Talk to SigmaValue", desc: "Connect with our team to explore the right AI, technology, or advisory solution for your organization.", icon: null, accent: [0.92, 0.44, 0.26], specs: null, bullets: [], action: "", href: "" };
+const contact = { key: "contact", num: "09", cat: "Contact", title: "LET'S BUILD\nWHAT'S NEXT", loc: "Talk to SigmaValue", desc: "Connect with our team to explore the right AI, technology, or advisory solution for your organization.", icon: null, accent: [0.92, 0.44, 0.26], specs: null, bullets: [], action: "", href: "" };
 
 const CHAPTERS = [hero, ...cards, contact];
 const CATEGORIES = [...new Set(cards.map((card) => card.cat))];

@@ -2,6 +2,25 @@ import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FiArrowUpRight, FiCheckCircle, FiCompass, FiExternalLink, FiLayers, FiMapPin, FiSearch } from "react-icons/fi";
 import { accentRgba, buildPhotoSvg } from "../../../utils/art";
+import { AgentPlatformModal } from "../../design2/components/AgentPlatformModal";
+import { EnterpriseAIModal } from "../../design2/components/EnterpriseAIModal";
+import {
+  agentGroups,
+  crossIndustrySolutions,
+  dealStructuringSolutions,
+  realEstateTechnologySolutions,
+  servicesAdvisorySolutions,
+  strategicTransactionSolutions,
+} from "../../design2/components/ServiceConstellation";
+
+const exploreModalContent = {
+  1: {},
+  2: { eyebrow: "CROSS-INDUSTRY AGENTIC AI", title: "From AI opportunity to enterprise-scale impact.", subtitle: "End-to-end advisory, implementation and optimization across industries and business functions.", solutions: crossIndustrySolutions },
+  3: { eyebrow: "REAL ESTATE TECHNOLOGY", title: "Transform every stage of real estate operations.", subtitle: "Connected technology, intelligent data and modern platforms for the complete real estate lifecycle.", solutions: realEstateTechnologySolutions },
+  4: { eyebrow: "DEAL STRUCTURING & CAPITAL ADVISORY", title: "Structure stronger deals and smarter capital.", subtitle: "Integrated transaction, financing and investment advisory designed to optimize risk, returns and project economics.", solutions: dealStructuringSolutions },
+  5: { eyebrow: "STRATEGIC TRANSACTION", title: "Navigate every transaction with clarity.", subtitle: "End-to-end strategic, diligence and execution support for complex real estate transactions.", solutions: strategicTransactionSolutions },
+  6: { eyebrow: "SERVICES ADVISORY", title: "Decision-ready real estate advisory.", subtitle: "Specialist intelligence and analysis for valuation, viability, markets and development decisions.", solutions: servicesAdvisorySolutions },
+};
 
 function Utility({ chapter }) {
   const [city, setCity] = useState("");
@@ -124,9 +143,10 @@ function HeroStage({ onExplore }) {
   );
 }
 
-function ChapterStage({ chapters, active }) {
+function ChapterStage({ chapters, active, theme }) {
   const ch = chapters[active];
   const carousel = useRef(null);
+  const [exploreCard, setExploreCard] = useState(null);
 
   useEffect(() => {
     let raf = 0, raw = scrollY / innerHeight, smooth = raw;
@@ -227,21 +247,14 @@ function ChapterStage({ chapters, active }) {
 
                 {card.action && (
                   <div className="bcard-action-row">
-                    {card.href && card.href !== "#" ? (
-                      <a
-                        className="btn-primary bcard-action-btn"
-                        href={card.href}
-                        target={card.href.includes("os.sigmavalue.ai") ? "_blank" : undefined}
-                        rel="noreferrer"
-                      >
-                        <span>{card.action}</span>
-                        <FiArrowUpRight />
-                      </a>
-                    ) : (
-                      <div className="badge-interactive bcard-action-badge">
-                        <span>{card.action}</span>
-                      </div>
-                    )}
+                    <button
+                      type="button"
+                      className="btn-primary bcard-action-btn"
+                      onClick={() => setExploreCard(idx - 1)}
+                    >
+                      <span>Explore More</span>
+                      <FiArrowUpRight />
+                    </button>
                   </div>
                 )}
 
@@ -259,6 +272,19 @@ function ChapterStage({ chapters, active }) {
           <HeroStage key="hero" />
         )}
       </AnimatePresence>
+
+      <AgentPlatformModal
+        show={exploreCard === 0}
+        onHide={() => setExploreCard(null)}
+        groups={agentGroups}
+        theme={theme}
+      />
+      <EnterpriseAIModal
+        show={exploreCard !== null && exploreCard !== 0}
+        onHide={() => setExploreCard(null)}
+        variant={exploreCard === 1 ? "connected" : "default"}
+        {...(exploreModalContent[exploreCard] || {})}
+      />
     </div>
   );
 }
