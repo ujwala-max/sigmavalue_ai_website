@@ -97,6 +97,11 @@
     linear-gradient(145deg, #101722, #0c131d) !important;
   box-shadow: none !important;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  isolation: isolate;
+  background-size: 112% auto !important;
+  background-position: left center !important;
+  background-repeat: no-repeat !important;
 }
 
 .cross-industry-card:hover {
@@ -109,6 +114,22 @@
   display: flex;
   flex-direction: column;
   padding: 24px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.cross-industry-card::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 12, 20, 0.94) 0%,
+    rgba(7, 12, 20, 0.78) 55%,
+    rgba(7, 12, 20, 0.25) 100%
+  );
 }
 
 .cross-industry-phase {
@@ -186,7 +207,53 @@
   -webkit-backdrop-filter: blur(8px);
 }
 
+body[data-design="design4"]
+.cross-industry-card:nth-child(1) {
+  background-image: url("/images/card1 dark.png") !important;
+}
+
+body[data-design="design4"]
+.cross-industry-card:nth-child(2) {
+  background-image: url("/images/card2 dark.png") !important;
+}
+
+body[data-design="design4"]
+.cross-industry-card:nth-child(3) {
+  background-image: url("/images/card3 drak.png") !important;
+}
+
+body[data-design="design4"]
+.cross-industry-card:nth-child(4) {
+  background-image: url("/images/card4 dark.png") !important;
+}
+
+
 /* Design 4 only: Cross Industry modal light-theme palette. */
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card:nth-child(1) {
+  background-image: url("/images/card1 light.png") !important;
+}
+
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card:nth-child(2) {
+  background-image: url("/images/card2 light.png") !important;
+}
+
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card:nth-child(3) {
+  background-image: url("/images/card3 light.png") !important;
+}
+
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card:nth-child(4) {
+  background-image: url("/images/card4 light.png") !important;
+}
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card::before {
+  background: rgba(225, 235, 236, 0.72);
+  backdrop-filter: blur(0.5px);
+  -webkit-backdrop-filter: blur(0.5px);
+}
 html[data-theme="light"] body[data-design="design4"] .cross-industry-modal {
   color: #18242b !important;
   border-color: rgba(42, 167, 163, 0.28) !important;
@@ -202,14 +269,29 @@ html[data-theme="light"] body[data-design="design4"] .cross-industry-header > di
   color: #2aa7a3 !important;
 }
 
-html[data-theme="light"] body[data-design="design4"] .cross-industry-header .modal-title,
+html[data-theme="light"] body[data-design="design4"] .cross-industry-header .modal-title {
+  color: #d9653f !important;
+  background: linear-gradient(90deg, #d9653f, #2c9691);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 html[data-theme="light"] body[data-design="design4"] .cross-industry-card .card-title {
-  color: #18242b !important;
+   color: #d9653f !important;
+  background: linear-gradient(90deg, #d9653f, #2c9691);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 html[data-theme="light"] body[data-design="design4"] .cross-industry-header p,
 html[data-theme="light"] body[data-design="design4"] .cross-industry-phase,
-html[data-theme="light"] body[data-design="design4"] .cross-industry-card .card-text,
+html[data-theme="light"] body[data-design="design4"]
+.cross-industry-card .card-text {
+  color: #40545d !important;
+  font-weight: 500;
+}
 html[data-theme="light"] body[data-design="design4"] .cross-industry-close {
   color: #51656e !important;
 }
@@ -220,9 +302,14 @@ html[data-theme="light"] body[data-design="design4"] .cross-industry-close {
 
 html[data-theme="light"] body[data-design="design4"] .cross-industry-card {
   color: #18242b !important;
-  border-color: rgba(91, 126, 132, 0.14) !important;
-  background: rgba(255, 255, 255, 0.96) !important;
-  box-shadow: 0 10px 28px rgba(40, 79, 86, 0.1) !important;
+  border-color: rgba(42, 167, 163, 0.24) !important;
+  background-color: #f7fbfc !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow:
+    0 10px 28px rgba(40, 79, 86, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
 }
 
 html[data-theme="light"] body[data-design="design4"] .cross-industry-card:hover {

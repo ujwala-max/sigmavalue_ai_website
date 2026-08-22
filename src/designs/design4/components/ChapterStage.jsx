@@ -5,6 +5,7 @@ import { accentRgba, buildPhotoSvg } from "../../../utils/art";
 import { AgentPlatformModal } from "../../design2/components/AgentPlatformModal";
 import { EnterpriseAIModal } from "../../design2/components/EnterpriseAIModal";
 import { CrossIndustryModal } from "./CrossIndustryModal";
+import { RealEstateTechnologyModal } from "./RealEstateTechnologyModal";
 import {
   agentGroups,
   crossIndustrySolutions,
@@ -281,7 +282,7 @@ function ChapterStage({ chapters, active, theme }) {
         theme={theme}
       />
       <EnterpriseAIModal
-        show={exploreCard !== null && exploreCard !== 0 && exploreCard !== 2}
+        show={exploreCard !== null && exploreCard !== 0 && exploreCard !== 2 && exploreCard !== 3}
         onHide={() => setExploreCard(null)}
         variant={exploreCard === 1 ? "connected" : "default"}
         {...(exploreModalContent[exploreCard] || {})}
@@ -290,6 +291,10 @@ function ChapterStage({ chapters, active, theme }) {
         show={exploreCard === 2}
         onHide={() => setExploreCard(null)}
         {...exploreModalContent[2]}
+      />
+      <RealEstateTechnologyModal
+        show={exploreCard === 3}
+        onHide={() => setExploreCard(null)}
       />
     </div>
   );

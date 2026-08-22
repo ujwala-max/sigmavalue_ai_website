@@ -1,6 +1,6 @@
 import { Button, Card, Modal } from "react-bootstrap";
 import { FiArrowRight, FiX } from "react-icons/fi";
-import "./CrossIndustryModal.css";
+import "../CrossIndustryModal.css";
 
 const PHASES = [
   "DISCOVERY / 4–6 WEEKS",
