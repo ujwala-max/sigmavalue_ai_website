@@ -4,6 +4,7 @@ import { FiArrowUpRight, FiCheckCircle, FiCompass, FiExternalLink, FiLayers, FiM
 import { accentRgba, buildPhotoSvg } from "../../../utils/art";
 import { AgentPlatformModal } from "../../design2/components/AgentPlatformModal";
 import { EnterpriseAIModal } from "../../design2/components/EnterpriseAIModal";
+import { CrossIndustryModal } from "./CrossIndustryModal";
 import {
   agentGroups,
   crossIndustrySolutions,
@@ -280,10 +281,15 @@ function ChapterStage({ chapters, active, theme }) {
         theme={theme}
       />
       <EnterpriseAIModal
-        show={exploreCard !== null && exploreCard !== 0}
+        show={exploreCard !== null && exploreCard !== 0 && exploreCard !== 2}
         onHide={() => setExploreCard(null)}
         variant={exploreCard === 1 ? "connected" : "default"}
         {...(exploreModalContent[exploreCard] || {})}
+      />
+      <CrossIndustryModal
+        show={exploreCard === 2}
+        onHide={() => setExploreCard(null)}
+        {...exploreModalContent[2]}
       />
     </div>
   );

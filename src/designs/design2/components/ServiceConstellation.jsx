@@ -156,7 +156,7 @@ export function ServiceConstellation({ chapters, active, theme }) {
     })}
     <div className="constellation-status"><span>{String(activeCard + 1).padStart(2, "0")}</span><i /><b>08 SERVICES RESOLVING</b></div>
     <AgentPlatformModal show={agentModal} onHide={() => setAgentModal(false)} groups={agentGroups} theme={theme} />
-    <EnterpriseAIModal show={enterpriseModal} onHide={() => setEnterpriseModal(false)} />
+    <EnterpriseAIModal show={enterpriseModal} onHide={() => setEnterpriseModal(false)} variant="connected" />
     <EnterpriseAIModal show={crossIndustryModal} onHide={() => setCrossIndustryModal(false)} eyebrow="CROSS-INDUSTRY AGENTIC AI" title="From AI opportunity to enterprise-scale impact." subtitle="End-to-end advisory, implementation and optimization across industries and business functions." solutions={crossIndustrySolutions} />
     <EnterpriseAIModal show={realEstateTechnologyModal} onHide={() => setRealEstateTechnologyModal(false)} eyebrow="REAL ESTATE TECHNOLOGY" title="Transform every stage of real estate operations." subtitle="Connected technology, intelligent data and modern platforms for the complete real estate lifecycle." solutions={realEstateTechnologySolutions} />
     <EnterpriseAIModal show={dealStructuringModal} onHide={() => setDealStructuringModal(false)} eyebrow="DEAL STRUCTURING & CAPITAL ADVISORY" title="Structure stronger deals and smarter capital." subtitle="Integrated transaction, financing and investment advisory designed to optimize risk, returns and project economics." solutions={dealStructuringSolutions} />

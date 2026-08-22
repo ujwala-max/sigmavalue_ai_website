@@ -48,7 +48,6 @@ export function EnterpriseAIModal({
   solutions = enterpriseSolutions,
   variant = "default",
   onExplore,
-  onExploreAll,
 }) {
   const [activeIndex, setActiveIndex] = useState(null);
 
@@ -67,31 +66,29 @@ export function EnterpriseAIModal({
       centered
       size="xl"
       dialogClassName="enterprise-ai-dialog"
-      contentClassName={`enterprise-ai-modal ${
-  connected ? "enterprise-ai-modal-connected" : ""
-}`}
+      contentClassName={`enterprise-ai-modal ${connected ? "enterprise-ai-modal-connected" : ""}`}
       backdropClassName="super-agent-backdrop"
     >
       {/* =========================
           HEADER
       ========================== */}
       <Modal.Header className="enterprise-ai-header">
-         <div>
-    <span>{eyebrow}</span>
+        <div>
+          <span>{eyebrow}</span>
 
-    <Modal.Title>
-      {connected && title.includes("your enterprise")
-        ? (
-          <>
-            {title.split("your enterprise")[0]}
-            <em>your enterprise</em>.
-          </>
-        )
-        : title}
-    </Modal.Title>
+          <Modal.Title>
+            {connected && title.includes("your enterprise")
+              ? (
+                <>
+                  {title.split("your enterprise")[0]}
+                  <em>your enterprise.</em>
+                </>
+              )
+              : title}
+          </Modal.Title>
 
-    <p>{subtitle}</p>
-    </div>
+          <p>{subtitle}</p>
+        </div>
 
         <Button
           variant="link"
@@ -126,33 +123,29 @@ export function EnterpriseAIModal({
             >
               {/* 01 → center */}
               <path
-                className={`network-line network-coral ${
-                  activeIndex === 0 ? "network-active" : ""
-                }`}
-                d="M 215 90 C 270 90 305 135 360 175"
+                className={`network-line network-coral ${activeIndex === 0 ? "network-active" : ""
+                  }`}
+                d="M 215 90 C 270 90 305 135 360 175 "
               />
 
               {/* 02 → center */}
               <path
-                className={`network-line network-teal ${
-                  activeIndex === 1 ? "network-active" : ""
-                }`}
+                className={`network-line network-teal ${activeIndex === 1 ? "network-active" : ""
+                  }`}
                 d="M 685 90 C 630 90 595 135 540 175"
               />
 
               {/* 03 → center */}
               <path
-                className={`network-line network-teal ${
-                  activeIndex === 2 ? "network-active" : ""
-                }`}
+                className={`network-line network-teal ${activeIndex === 2 ? "network-active" : ""
+                  }`}
                 d="M 215 340 C 270 340 305 295 360 255"
               />
 
               {/* 04 → center */}
               <path
-                className={`network-line network-coral ${
-                  activeIndex === 3 ? "network-active" : ""
-                }`}
+                className={`network-line network-coral ${activeIndex === 3 ? "network-active" : ""
+                  }`}
                 d="M 685 340 C 630 340 595 295 540 255"
               />
 
@@ -189,15 +182,15 @@ export function EnterpriseAIModal({
             {/* =========================
                 CENTER AI HUB
             ========================== */}
-                      <div className="enterprise-ai-core">
-            <span className="enterprise-ai-core-orbit enterprise-ai-core-orbit-one" />
-            <span className="enterprise-ai-core-orbit enterprise-ai-core-orbit-two" />
+            <div className="enterprise-ai-core">
+              <span className="enterprise-ai-core-orbit enterprise-ai-core-orbit-one" />
+              <span className="enterprise-ai-core-orbit enterprise-ai-core-orbit-two" />
 
-            <span className="enterprise-ai-core-platform">
-              <i className="enterprise-ai-core-cube-top" />
-              <i className="enterprise-ai-core-cube-front" />
-            </span>
-          </div>
+              <span className="enterprise-ai-core-platform">
+                <i className="enterprise-ai-core-cube-top" />
+                <i className="enterprise-ai-core-cube-front" />
+              </span>
+            </div>
 
             {/* =========================
                 FOUR DYNAMIC CARDS
@@ -216,9 +209,8 @@ export function EnterpriseAIModal({
               return (
                 <Card
                   key={solution.id || solution.title}
-                  className={`enterprise-solution-card enterprise-connected-card card-${index + 1} ${theme} ${
-                    activeIndex === index ? "solution-active" : ""
-                  }`}
+                  className={`enterprise-solution-card enterprise-connected-card card-${index + 1} ${theme} ${activeIndex === index ? "solution-active" : ""
+                    }`}
                   onMouseEnter={() => setActiveIndex(index)}
                   onMouseLeave={() => setActiveIndex(null)}
                   onClick={() => handleExplore(solution, index)}
@@ -241,8 +233,9 @@ export function EnterpriseAIModal({
 
                     </div>
 
-                    {/* Title */}
-                    <Card.Title>{title}</Card.Title>
+                    <div className="enterprise-card-heading">
+                      <Card.Title>{title}</Card.Title>
+                    </div>
 
                     {/* Description */}
                     <Card.Text>{text}</Card.Text>
@@ -253,16 +246,6 @@ export function EnterpriseAIModal({
               );
             })}
 
-            {/* =========================
-                EXPLORE ALL BUTTON
-            ========================== */}
-            <Button
-              className="enterprise-all-capabilities"
-              onClick={() => onExploreAll?.(solutions)}
-            >
-              Explore All Capabilities
-              <FiArrowRight />
-            </Button>
           </div>
         </Modal.Body>
       ) : (
