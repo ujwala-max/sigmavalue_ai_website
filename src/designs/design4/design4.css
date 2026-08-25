@@ -1,20 +1,17 @@
 @charset "UTF-8";
 
-/* Reuse Design 2's Explore More modal presentation. The layer keeps Design 4's
-   own unlayered page styles authoritative while exposing the shared modal rules. */
+
 @import url("../design2/design2.css") layer(design-two-explore-modals);
 
-/* ==========================================================================
-   SigmaValue Official Design System & Theme Variables
-   ========================================================================== */
+
 
 :root {
-  /* Fonts */
+  
   --font-sans: 'Space Mono', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace, sans-serif;
   --font-display: 'Fraunces', serif;
   --font-brand: 'Outfit', sans-serif;
 
-  /* Official Brand Colors extracted from SV logo */
+  
   --brand-coral: #e87042;
   --brand-peach: #f0865e;
   --brand-teal: #43a09b;
@@ -23,7 +20,7 @@
   --brand-gradient: linear-gradient(135deg, #e87042 0%, #43a09b 100%);
   --brand-glow: 0 0 24px rgba(232, 112, 66, 0.35);
 
-  /* Dark Theme Palette (Default) */
+  
   --bg-primary: #070a12;
   --bg-secondary: #0c1222;
   --bg-card: rgba(8, 14, 26, 0.90);
@@ -36,7 +33,7 @@
   --border-focus: rgba(232, 112, 66, 0.6);
 
   --text-primary: #f8fafc;
-  /* Theme-aware component variables */
+  
   --bg-bento: rgba(0, 0, 0, 0.28);
   --bg-highlight: rgba(255, 255, 255, 0.03);
   --border-highlight: rgba(255, 255, 255, 0.05);
@@ -69,7 +66,7 @@ html[data-theme="light"] body[data-design="design4"] {
   --text-secondary: #334155;
   --text-muted: #64748b;
 
-  /* Crisp high-contrast light theme containers & typography */
+  
   --bg-bento: rgba(15, 23, 42, 0.035);
   --bg-highlight: rgba(15, 23, 42, 0.02);
   --border-highlight: rgba(15, 23, 42, 0.06);
@@ -80,7 +77,7 @@ html[data-theme="light"] body[data-design="design4"] {
   --shadow-lg: 0 20px 60px rgba(15, 23, 42, 0.10);
 }
 
-/* Base Reset */
+
 *, *::before, *::after {
   margin: 0;
   padding: 0;
@@ -114,9 +111,7 @@ button, input, textarea {
   color: inherit;
 }
 
-/* ==========================================================================
-   Scroll Driver & Stage
-   ========================================================================== */
+
 
 #scroll-spacer {
   position: relative;
@@ -163,9 +158,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   z-index: 1;
 }
 
-/* ==========================================================================
-   Site Header & Top Navigation
-   ========================================================================== */
+
 
 .site-header {
   position: fixed;
@@ -250,7 +243,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   background: rgba(255, 255, 255, 0.06);
 }
 
-/* Dropdown */
+
 .dropdown-wrapper {
   position: relative;
 }
@@ -325,7 +318,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   margin-top: 2px;
 }
 
-/* Nav Actions */
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -400,9 +393,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   border-radius: 8px;
 }
 
-/* ==========================================================================
-   Announcement Banner
-   ========================================================================== */
+
 
 .announcement-banner {
   position: fixed;
@@ -465,9 +456,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   display: none;
 }
 
-/* ==========================================================================
-   Main Stage Content & Left Narrative Panel
-   ========================================================================== */
+
 
 #content {
   position: absolute;
@@ -480,7 +469,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   pointer-events: none;
 }
 
-/* Hero Stage Card / Panel */
+
 .hero-stage-card {
   pointer-events: auto;
   width: 100%;
@@ -511,7 +500,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   border-radius: 10px;
 }
 
-/* 3D Carousel (Centered on Screen in Front of 3D Building) */
+
 #carousel3d {
   position: absolute;
   top: 52%;
@@ -551,8 +540,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   pointer-events: auto;
 }
 
-/* Design 4 desktop composition: compact lower card with the building
-   centered in the open portion of the viewport. */
+
 @media (min-width: 769px) {
   body[data-design="design4"] #carousel3d {
     top: 68%;
@@ -596,7 +584,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   pointer-events: none;
 }
 
-/* Rich Data Overlay on 3D Card */
+
 .bcard-overlay {
   position: absolute;
   inset: 0;
@@ -742,9 +730,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   padding: 6px 12px;
 }
 
-/* ==========================================================================
-   Hero Stage Elements
-   ========================================================================== */
+
 
 .hero-badge {
   display: inline-flex;
@@ -869,9 +855,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   line-height: 1.3;
 }
 
-/* ==========================================================================
-   Chapter Stage & Bento Details
-   ========================================================================== */
+
 
 .panel-header {
   display: flex;
@@ -941,7 +925,7 @@ html[data-theme="light"] body[data-design="design4"] .vignette {
   color: var(--text-secondary);
 }
 
-/* Specs Bento Grid */
+
 .specs-bento-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -994,7 +978,7 @@ html[data-theme="light"] body[data-design="design4"] .location-pill {
   color: #c44e21;
 }
 
-/* Capabilities List */
+
 .highlights-container {
   display: flex;
   flex-direction: column;
@@ -1066,9 +1050,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   border-radius: var(--radius-pill);
 }
 
-/* ==========================================================================
-   Utility Bento & Quick Routes
-   ========================================================================== */
+
 
 .utility-bento {
   background: var(--bg-bento);
@@ -1172,9 +1154,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   color: var(--brand-coral);
 }
 
-/* ==========================================================================
-   Left Category Rail
-   ========================================================================== */
+
 
 #leftNav {
   position: fixed;
@@ -1248,9 +1228,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   font-weight: 600;
 }
 
-/* ==========================================================================
-   Pager Indicator (Top-Right / Side)
-   ========================================================================== */
+
 
 #pager {
   position: fixed;
@@ -1319,9 +1297,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   color: var(--text-secondary);
 }
 
-/* ==========================================================================
-   AI Assistant Floating Widget
-   ========================================================================== */
+
 
 .ai-assistant-wrapper {
   position: fixed;
@@ -1478,7 +1454,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   cursor: pointer;
 }
 
-/* Floating Demo Pill */
+
 .floating-demo-pill {
   position: fixed;
   bottom: 24px;
@@ -1502,9 +1478,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   box-shadow: 0 6px 22px rgba(232, 112, 66, 0.5);
 }
 
-/* ==========================================================================
-   Contact Panel
-   ========================================================================== */
+
 
 .contact-panel {
   position: absolute;
@@ -1614,9 +1588,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   margin-top: 4px;
 }
 
-/* ==========================================================================
-   Scroll Cue Indicator
-   ========================================================================== */
+
 
 #cue {
   position: fixed;
@@ -1658,9 +1630,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   animation: scrollPulse 1.8s infinite ease-in-out;
 }
 
-/* ==========================================================================
-   Site Drawer & Offcanvas
-   ========================================================================== */
+
 
 #siteDrawer {
   background: var(--bg-card) !important;
@@ -1769,7 +1739,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   transform: translateX(2px);
 }
 
-/* Products Accordion */
+
 .drawer-accordion {
   display: flex;
   flex-direction: column;
@@ -1857,7 +1827,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   transform: translateX(2px);
 }
 
-/* Footer / Actions */
+
 .drawer-foot {
   padding: 16px 18px;
   border-top: 1px solid var(--border-subtle);
@@ -1912,9 +1882,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   background: rgba(232, 112, 66, 0.08);
 }
 
-/* ==========================================================================
-   Loader
-   ========================================================================== */
+
 
 #loader {
   position: fixed;
@@ -1986,9 +1954,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   transition: width 0.15s ease;
 }
 
-/* ==========================================================================
-   Keyframes & Animations
-   ========================================================================== */
+
 
 @keyframes pulseGlow {
   0%, 100% { opacity: 1; transform: scale(1); }
@@ -2010,15 +1976,11 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* ==========================================================================
-   Responsive Adaptations
-   ========================================================================== */
 
 
 
-/* ========================================================================== 
-   Responsive — Tablet / Compact Desktop (1140px) — Switch to Hamburger
-   ========================================================================== */
+
+
 
 @media (max-width: 1140px) {
   .main-nav {
@@ -2045,9 +2007,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   }
 }
 
-/* ==========================================================================
-   Responsive — Mobile (768px) — Centered / Bottom Stage Layout
-   ========================================================================== */
+
 
 @media (max-width: 768px) {
   .bcard {
@@ -2057,7 +2017,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     padding: 0;
   }
 
-  /* ── Area 1: Header ── */
+  
   .site-header {
     top: 0;
     padding: 0 12px;
@@ -2085,7 +2045,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     max-width: 100%;
   }
 
-  /* Hide Sign In on mobile — keep Request Demo + hamburger */
+  
   .btn-signin {
     display: none;
   }
@@ -2095,9 +2055,9 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     padding: 6px 12px;
   }
 
-  /* ── Area 2: Split-Screen — Building (top 42%) + Card (bottom 58%) ── */
+  
   #content {
-    /* Position card at the bottom 60% of viewport */
+    
     padding: 0;
     align-items: flex-end;
     justify-content: center;
@@ -2105,7 +2065,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
 
   .hero-stage-card,
   .textblock-panel {
-    /* Card takes the bottom 58% of the screen */
+    
     position: absolute;
     bottom: 0;
     left: 0;
@@ -2115,18 +2075,18 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     height: 62vh;
     max-height: 62vh;
     margin: 0;
-    padding: 18px 18px 72px 18px; /* 72px bottom padding for pager bar */
-    /* Rounded top corners only — like a bottom sheet */
+    padding: 18px 18px 72px 18px; 
+    
     border-radius: 22px 22px 0 0;
     border-bottom: none;
     overflow-y: auto;
-    /* Ensure building is visible above the card */
+    
     background: var(--bg-card);
     backdrop-filter: blur(28px);
     -webkit-backdrop-filter: blur(28px);
   }
 
-  /* Pull handle visual cue */
+  
   .hero-stage-card::before,
   .textblock-panel::before {
     content: "";
@@ -2144,13 +2104,13 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     background: rgba(15, 23, 42, 0.15);
   }
 
-  /* Hero badge row smaller on mobile */
+  
   .hero-badge {
     font-size: 9px;
     padding: 3px 9px;
   }
 
-  /* Titles */
+  
   .hero-title {
     font-size: 22px;
     line-height: 1.2;
@@ -2161,7 +2121,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     line-height: 1.2;
   }
 
-  /* Bento grid → 2 columns */
+  
   .specs-bento-grid {
     grid-template-columns: repeat(2, 1fr);
     padding: 10px;
@@ -2172,7 +2132,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Compact highlights on mobile */
+  
   .highlights-grid {
     gap: 4px;
   }
@@ -2182,9 +2142,9 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     font-size: 12px;
   }
 
-  /* ── Area 3: Pager → Full-Width Fixed Bottom Bar ── */
+  
   #pager {
-    /* Override top-right floating → full-width bottom bar */
+    
     top: auto;
     right: 0;
     left: 0;
@@ -2225,7 +2185,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     max-width: 160px;
   }
 
-  /* ── Area 4: AskBar — Repositioned above pager bar ── */
+  
   .ai-assistant-wrapper {
     bottom: 60px;
     right: 12px;
@@ -2243,12 +2203,12 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     font-size: 11.5px;
   }
 
-  /* Scroll Cue — hide behind pager */
+  
   #cue {
     bottom: 70px;
   }
 
-  /* Hide elements not needed on mobile */
+  
   .floating-demo-pill {
     display: none;
   }
@@ -2257,7 +2217,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
     display: none;
   }
 
-  /* Contact panel on mobile */
+  
   .contact-panel {
     padding: 60px 16px 72px 16px;
   }
@@ -2274,12 +2234,10 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   }
 }
 
-/* ==========================================================================
-   Responsive — Landscape Mobile (max-height: 480px)
-   ========================================================================== */
+
 
 @media (max-height: 480px) and (orientation: landscape) {
-  /* Side-by-side: card on left, building on right */
+  
   #content {
     padding: 52px 0 0 0;
     align-items: stretch;
@@ -3011,7 +2969,7 @@ html[data-theme="light"] body[data-design="design4"] .check-icon {
   -webkit-backdrop-filter: blur(8px);
 }
 
-/* Connected Enterprise AI modal — light theme */
+
 html[data-theme="light"] body[data-design="design4"]
 .enterprise-ai-modal.enterprise-ai-modal-connected {
   color: #243239 !important;
@@ -3215,7 +3173,7 @@ html[data-theme="light"] body[data-design="design4"]
 
 }
 
-/* Keep the capability cards inside the modal on short laptop screens. */
+
 @media (min-width: 601px) and (max-height: 600px) {
   .enterprise-ai-modal.enterprise-ai-modal-connected
   .enterprise-ai-header {

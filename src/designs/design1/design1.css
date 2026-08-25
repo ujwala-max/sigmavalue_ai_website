@@ -1,16 +1,14 @@
 @charset "UTF-8";
 
-/* ==========================================================================
-   SigmaValue Official Design System & Theme Variables
-   ========================================================================== */
+
 
 :root {
-  /* Fonts */
+  
   --font-sans: 'Space Mono', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace, sans-serif;
   --font-display: 'Fraunces', serif;
   --font-brand: 'Outfit', sans-serif;
 
-  /* Official Brand Colors extracted from SV logo */
+  
   --brand-coral: #e87042;
   --brand-peach: #f0865e;
   --brand-teal: #43a09b;
@@ -19,7 +17,7 @@
   --brand-gradient: linear-gradient(135deg, #e87042 0%, #43a09b 100%);
   --brand-glow: 0 0 24px rgba(232, 112, 66, 0.35);
 
-  /* Dark Theme Palette (Default) */
+  
   --bg-primary: #070a12;
   --bg-secondary: #0c1222;
   --bg-card: rgba(8, 14, 26, 0.90);
@@ -32,7 +30,7 @@
   --border-focus: rgba(232, 112, 66, 0.6);
 
   --text-primary: #f8fafc;
-  /* Theme-aware component variables */
+  
   --bg-bento: rgba(0, 0, 0, 0.28);
   --bg-highlight: rgba(255, 255, 255, 0.03);
   --border-highlight: rgba(255, 255, 255, 0.05);
@@ -65,7 +63,7 @@
   --text-secondary: #334155;
   --text-muted: #64748b;
 
-  /* Crisp high-contrast light theme containers & typography */
+  
   --bg-bento: rgba(15, 23, 42, 0.035);
   --bg-highlight: rgba(15, 23, 42, 0.02);
   --border-highlight: rgba(15, 23, 42, 0.06);
@@ -76,7 +74,7 @@
   --shadow-lg: 0 20px 60px rgba(15, 23, 42, 0.10);
 }
 
-/* Base Reset */
+
 *, *::before, *::after {
   margin: 0;
   padding: 0;
@@ -110,9 +108,7 @@ button, input, textarea {
   color: inherit;
 }
 
-/* ==========================================================================
-   Scroll Driver & Stage
-   ========================================================================== */
+
 
 #scroll-spacer {
   position: relative;
@@ -159,9 +155,7 @@ button, input, textarea {
   z-index: 1;
 }
 
-/* ==========================================================================
-   Site Header & Top Navigation
-   ========================================================================== */
+
 
 .site-header {
   position: fixed;
@@ -246,7 +240,7 @@ button, input, textarea {
   background: rgba(255, 255, 255, 0.06);
 }
 
-/* Dropdown */
+
 .dropdown-wrapper {
   position: relative;
 }
@@ -321,7 +315,7 @@ button, input, textarea {
   margin-top: 2px;
 }
 
-/* Nav Actions */
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -396,9 +390,7 @@ button, input, textarea {
   border-radius: 8px;
 }
 
-/* ==========================================================================
-   Announcement Banner
-   ========================================================================== */
+
 
 .announcement-banner {
   position: fixed;
@@ -461,9 +453,7 @@ button, input, textarea {
   display: none;
 }
 
-/* ==========================================================================
-   Main Stage Content & Left Narrative Panel
-   ========================================================================== */
+
 
 #content {
   position: absolute;
@@ -476,7 +466,7 @@ button, input, textarea {
   pointer-events: none;
 }
 
-/* Hero Stage Card / Panel */
+
 .hero-stage-card {
   pointer-events: auto;
   width: 100%;
@@ -507,7 +497,7 @@ button, input, textarea {
   border-radius: 10px;
 }
 
-/* 3D Carousel (Centered on Screen in Front of 3D Building) */
+
 #carousel3d {
   position: absolute;
   top: 52%;
@@ -579,7 +569,7 @@ button, input, textarea {
   pointer-events: none;
 }
 
-/* Rich Data Overlay on 3D Card */
+
 .bcard-overlay {
   position: absolute;
   inset: 0;
@@ -725,9 +715,7 @@ button, input, textarea {
   padding: 6px 12px;
 }
 
-/* ==========================================================================
-   Hero Stage Elements
-   ========================================================================== */
+
 
 .hero-badge {
   display: inline-flex;
@@ -852,9 +840,7 @@ button, input, textarea {
   line-height: 1.3;
 }
 
-/* ==========================================================================
-   Chapter Stage & Bento Details
-   ========================================================================== */
+
 
 .panel-header {
   display: flex;
@@ -924,7 +910,7 @@ button, input, textarea {
   color: var(--text-secondary);
 }
 
-/* Specs Bento Grid */
+
 .specs-bento-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -977,7 +963,7 @@ button, input, textarea {
   color: #c44e21;
 }
 
-/* Capabilities List */
+
 .highlights-container {
   display: flex;
   flex-direction: column;
@@ -1049,9 +1035,7 @@ button, input, textarea {
   border-radius: var(--radius-pill);
 }
 
-/* ==========================================================================
-   Utility Bento & Quick Routes
-   ========================================================================== */
+
 
 .utility-bento {
   background: var(--bg-bento);
@@ -1155,9 +1139,7 @@ button, input, textarea {
   color: var(--brand-coral);
 }
 
-/* ==========================================================================
-   Left Category Rail
-   ========================================================================== */
+
 
 #leftNav {
   position: fixed;
@@ -1231,9 +1213,7 @@ button, input, textarea {
   font-weight: 600;
 }
 
-/* ==========================================================================
-   Pager Indicator (Top-Right / Side)
-   ========================================================================== */
+
 
 #pager {
   position: fixed;
@@ -1302,9 +1282,7 @@ button, input, textarea {
   color: var(--text-secondary);
 }
 
-/* ==========================================================================
-   AI Assistant Floating Widget
-   ========================================================================== */
+
 
 .ai-assistant-wrapper {
   position: fixed;
@@ -1461,7 +1439,7 @@ button, input, textarea {
   cursor: pointer;
 }
 
-/* Floating Demo Pill */
+
 .floating-demo-pill {
   position: fixed;
   bottom: 24px;
@@ -1485,9 +1463,7 @@ button, input, textarea {
   box-shadow: 0 6px 22px rgba(232, 112, 66, 0.5);
 }
 
-/* ==========================================================================
-   Contact Panel
-   ========================================================================== */
+
 
 .contact-panel {
   position: absolute;
@@ -1597,9 +1573,7 @@ button, input, textarea {
   margin-top: 4px;
 }
 
-/* ==========================================================================
-   Scroll Cue Indicator
-   ========================================================================== */
+
 
 #cue {
   position: fixed;
@@ -1641,9 +1615,7 @@ button, input, textarea {
   animation: scrollPulse 1.8s infinite ease-in-out;
 }
 
-/* ==========================================================================
-   Site Drawer & Offcanvas
-   ========================================================================== */
+
 
 #siteDrawer {
   background: var(--bg-card) !important;
@@ -1752,7 +1724,7 @@ button, input, textarea {
   transform: translateX(2px);
 }
 
-/* Products Accordion */
+
 .drawer-accordion {
   display: flex;
   flex-direction: column;
@@ -1840,7 +1812,7 @@ button, input, textarea {
   transform: translateX(2px);
 }
 
-/* Footer / Actions */
+
 .drawer-foot {
   padding: 16px 18px;
   border-top: 1px solid var(--border-subtle);
@@ -1895,9 +1867,7 @@ button, input, textarea {
   background: rgba(232, 112, 66, 0.08);
 }
 
-/* ==========================================================================
-   Loader
-   ========================================================================== */
+
 
 #loader {
   position: fixed;
@@ -1969,9 +1939,7 @@ button, input, textarea {
   transition: width 0.15s ease;
 }
 
-/* ==========================================================================
-   Keyframes & Animations
-   ========================================================================== */
+
 
 @keyframes pulseGlow {
   0%, 100% { opacity: 1; transform: scale(1); }
@@ -1993,15 +1961,11 @@ button, input, textarea {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* ==========================================================================
-   Responsive Adaptations
-   ========================================================================== */
 
 
 
-/* ========================================================================== 
-   Responsive — Tablet / Compact Desktop (1140px) — Switch to Hamburger
-   ========================================================================== */
+
+
 
 @media (max-width: 1140px) {
   .main-nav {
@@ -2028,9 +1992,7 @@ button, input, textarea {
   }
 }
 
-/* ==========================================================================
-   Responsive — Mobile (768px) — Centered / Bottom Stage Layout
-   ========================================================================== */
+
 
 @media (max-width: 768px) {
   .bcard {
@@ -2040,7 +2002,7 @@ button, input, textarea {
     padding: 0;
   }
 
-  /* ── Area 1: Header ── */
+  
   .site-header {
     top: 0;
     padding: 0 12px;
@@ -2068,7 +2030,7 @@ button, input, textarea {
     max-width: 100%;
   }
 
-  /* Hide Sign In on mobile — keep Request Demo + hamburger */
+  
   .btn-signin {
     display: none;
   }
@@ -2078,9 +2040,9 @@ button, input, textarea {
     padding: 6px 12px;
   }
 
-  /* ── Area 2: Split-Screen — Building (top 42%) + Card (bottom 58%) ── */
+  
   #content {
-    /* Position card at the bottom 60% of viewport */
+    
     padding: 0;
     align-items: flex-end;
     justify-content: center;
@@ -2088,7 +2050,7 @@ button, input, textarea {
 
   .hero-stage-card,
   .textblock-panel {
-    /* Card takes the bottom 58% of the screen */
+    
     position: absolute;
     bottom: 0;
     left: 0;
@@ -2098,18 +2060,18 @@ button, input, textarea {
     height: 62vh;
     max-height: 62vh;
     margin: 0;
-    padding: 18px 18px 72px 18px; /* 72px bottom padding for pager bar */
-    /* Rounded top corners only — like a bottom sheet */
+    padding: 18px 18px 72px 18px; 
+    
     border-radius: 22px 22px 0 0;
     border-bottom: none;
     overflow-y: auto;
-    /* Ensure building is visible above the card */
+    
     background: var(--bg-card);
     backdrop-filter: blur(28px);
     -webkit-backdrop-filter: blur(28px);
   }
 
-  /* Pull handle visual cue */
+  
   .hero-stage-card::before,
   .textblock-panel::before {
     content: "";
@@ -2127,13 +2089,13 @@ button, input, textarea {
     background: rgba(15, 23, 42, 0.15);
   }
 
-  /* Hero badge row smaller on mobile */
+  
   .hero-badge {
     font-size: 9px;
     padding: 3px 9px;
   }
 
-  /* Titles */
+  
   .hero-title {
     font-size: 22px;
     line-height: 1.2;
@@ -2144,7 +2106,7 @@ button, input, textarea {
     line-height: 1.2;
   }
 
-  /* Bento grid → 2 columns */
+  
   .specs-bento-grid {
     grid-template-columns: repeat(2, 1fr);
     padding: 10px;
@@ -2155,7 +2117,7 @@ button, input, textarea {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Compact highlights on mobile */
+  
   .highlights-grid {
     gap: 4px;
   }
@@ -2165,9 +2127,9 @@ button, input, textarea {
     font-size: 12px;
   }
 
-  /* ── Area 3: Pager → Full-Width Fixed Bottom Bar ── */
+  
   #pager {
-    /* Override top-right floating → full-width bottom bar */
+    
     top: auto;
     right: 0;
     left: 0;
@@ -2208,7 +2170,7 @@ button, input, textarea {
     max-width: 160px;
   }
 
-  /* ── Area 4: AskBar — Repositioned above pager bar ── */
+  
   .ai-assistant-wrapper {
     bottom: 60px;
     right: 12px;
@@ -2226,12 +2188,12 @@ button, input, textarea {
     font-size: 11.5px;
   }
 
-  /* Scroll Cue — hide behind pager */
+  
   #cue {
     bottom: 70px;
   }
 
-  /* Hide elements not needed on mobile */
+  
   .floating-demo-pill {
     display: none;
   }
@@ -2240,7 +2202,7 @@ button, input, textarea {
     display: none;
   }
 
-  /* Contact panel on mobile */
+  
   .contact-panel {
     padding: 60px 16px 72px 16px;
   }
@@ -2257,12 +2219,10 @@ button, input, textarea {
   }
 }
 
-/* ==========================================================================
-   Responsive — Landscape Mobile (max-height: 480px)
-   ========================================================================== */
+
 
 @media (max-height: 480px) and (orientation: landscape) {
-  /* Side-by-side: card on left, building on right */
+  
   #content {
     padding: 52px 0 0 0;
     align-items: stretch;

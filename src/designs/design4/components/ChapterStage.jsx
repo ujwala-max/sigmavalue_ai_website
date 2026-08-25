@@ -6,6 +6,9 @@ import { AgentPlatformModal } from "../../design2/components/AgentPlatformModal"
 import { EnterpriseAIModal } from "../../design2/components/EnterpriseAIModal";
 import { CrossIndustryModal } from "./CrossIndustryModal";
 import { RealEstateTechnologyModal } from "./RealEstateTechnologyModal";
+import { DealStructuringCapitalAdvisoryModal } from "./DealStructuringCapitalAdvisoryModal";
+import { StrategicTransactionModal } from "./StrategicTransactionModal";
+import { ServicesAdvisoryModal } from "./ServicesAdvisoryModal";
 import {
   agentGroups,
   crossIndustrySolutions,
@@ -282,7 +285,7 @@ function ChapterStage({ chapters, active, theme }) {
         theme={theme}
       />
       <EnterpriseAIModal
-        show={exploreCard !== null && exploreCard !== 0 && exploreCard !== 2 && exploreCard !== 3}
+        show={exploreCard !== null && exploreCard !== 0 && exploreCard !== 2 && exploreCard !== 3 && exploreCard !== 4 && exploreCard !== 5 && exploreCard !== 6}
         onHide={() => setExploreCard(null)}
         variant={exploreCard === 1 ? "connected" : "default"}
         {...(exploreModalContent[exploreCard] || {})}
@@ -294,6 +297,18 @@ function ChapterStage({ chapters, active, theme }) {
       />
       <RealEstateTechnologyModal
         show={exploreCard === 3}
+        onHide={() => setExploreCard(null)}
+      />
+      <DealStructuringCapitalAdvisoryModal
+        show={exploreCard === 4}
+        onHide={() => setExploreCard(null)}
+      />
+      <StrategicTransactionModal
+        show={exploreCard === 5}
+        onHide={() => setExploreCard(null)}
+      />
+      <ServicesAdvisoryModal
+        show={exploreCard === 6}
         onHide={() => setExploreCard(null)}
       />
     </div>

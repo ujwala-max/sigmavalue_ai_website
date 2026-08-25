@@ -1,8 +1,4 @@
-/*
- * Design 2 intentionally inherits the complete Design 1 visual system.
- * Its implementation remains separated under /design2 so it can be
- * developed independently later without changing Design 1.
- */
+
 
 html[data-theme="light"] body[data-design="design2"] {
   --bg-primary: #EDF4F8;
@@ -115,7 +111,7 @@ body[data-design="design2"] .service-constellation {
 .orbit-card-image {
   position: absolute;
   inset: 0;
-  background-size: 600%; /* Zooms the image */
+  background-size: 600%; 
   background-repeat: no-repeat;
   background-position: center;
   opacity: 0.7;
@@ -614,7 +610,7 @@ body[data-design="design2"] .service-constellation {
   }
 }
 
-/* Connected Enterprise AI modal — shared by Design 2 and Design 4 */
+
 .enterprise-ai-modal:has(.enterprise-connected-body) {
   --enterprise-surface: #020d15;
   --enterprise-card: rgba(4, 20, 31, .94);
@@ -920,7 +916,7 @@ html[data-theme="light"] .enterprise-connected-card {
   }
 }
 
-/*/* Agentic AI Platform — 3D Planetary Orbit & Modal */
+
 .super-agent-backdrop.show {
   opacity: .82;
   backdrop-filter: blur(10px);
@@ -1129,7 +1125,7 @@ body.modal-open {
   font-weight: 750;
 }
 
-/* ── 3D Planetary Orbit Scene ── */
+
 .super-orbit {
   position: relative;
   width: min(940px, 86vw);
@@ -1269,7 +1265,7 @@ body.modal-open {
   font-weight: 750;
 }
 
-/* Orbiting Agent Planets (3D Positioned) */
+
 .super-orbit-agent {
   position: absolute;
   left: 50%;
@@ -1377,7 +1373,7 @@ body.modal-open {
   color: var(--brand-teal) !important;
 }
 
-/* Active System Card */
+
 .super-active-card {
   position: relative;
   z-index: 12;
@@ -1637,7 +1633,7 @@ body.modal-open {
   border-radius: 14px;
 }
 
-/* Enterprise AI capability modal */
+
 .enterprise-ai-dialog {
   width: min(1040px, calc(100vw - 40px)) !important;
   max-width: none !important;
